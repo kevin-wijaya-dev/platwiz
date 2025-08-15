@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "platwiz1.sln"
+    "dotnet.defaultSolution": "platwiz.sln"
 }
