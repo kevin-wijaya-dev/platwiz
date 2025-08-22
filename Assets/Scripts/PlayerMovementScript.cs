@@ -30,6 +30,9 @@ public class PlayerScript : MonoBehaviour
 
     private void Update()
     {
+        // if (!transform.GetComponent<PlayerSpawnPlatform>().isBuilding)
+        // {
+        // }
         HandleJumpAmmount();
         HandleMovementInput();
         HandleRespawn();
@@ -75,7 +78,8 @@ public class PlayerScript : MonoBehaviour
         }
         if (Physics2D.BoxCast(transform.position, boxCastSizeWall, 0, transform.right, boxCastDistanceWall, wallMask) && wallJumpAmmount > 0 && !isHanging)
         {
-            jumpAmmount += 1;
+            // jumpAmmount += 1;
+            jumpAmmount = jumpAmmountMax;
             wallJumpAmmount -= 1;
             isHanging = true;
         }
